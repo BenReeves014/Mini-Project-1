@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Course Explorer</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>Course Explorer</h1>
+  </header>
+
+  <section class="upload-section">
+    <h2>Load Courses (JSON)</h2>
+    <input type="file" id="fileInput" />
+    <p id="errorMessage" class="error-text hidden"></p>
+  </section>
+
+  <section class="controls-section">
+    <h2>Sort and Filter</h2>
+    <div class="controls-bar">
+      <label for="filterDepartment">Department:
+        <select id="filterDepartment">
+          <option value="all">All</option>
+        </select>
+      </label>
+
+      <label for="filterLevel">Level:
+        <select id="filterLevel">
+          <option value="all">All</option>
+        </select>
+      </label>
+
+      <label for="filterCredits">Credits:
+        <select id="filterCredits">
+          <option value="all">All</option>
+        </select>
+      </label>
+
+      <label for="filterInstructor">Instructor:
+        <select id="filterInstructor">
+          <option value="all">All</option>
+        </select>
+      </label>
+
+      <label for="sortSelect">Sort By:
+        <select id="sortSelect">
+          <option value="none">None</option>
+          <option value="id-asc">ID (A–Z)</option>
+          <option value="id-desc">ID (Z–A)</option>
+          <option value="title-asc">Title (A–Z)</option>
+          <option value="title-desc">Title (Z–A)</option>
+          <option value="semester-asc">Semester (Earliest first)</option>
+          <option value="semester-desc">Semester (Latest first)</option>
+        </select>
+      </label>
+    </div>
+  </section>
+
+  <main class="main-layout">
+    <section class="course-list-section">
+      <ul id="courseList" class="course-list"></ul>
+    </section>
+
+    <aside class="course-details-section">
+      <div id="courseDetails" class="details-box">
+        <p class="placeholder-text">Select a course to view details.</p>
+      </div>
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
